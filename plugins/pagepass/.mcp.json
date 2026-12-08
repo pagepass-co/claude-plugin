@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "pagepass": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/launch.mjs"],
+      "env": { "PAGEPASS_PLUGIN_DATA": "${CLAUDE_PLUGIN_DATA}" }
+    }
+  }
+}

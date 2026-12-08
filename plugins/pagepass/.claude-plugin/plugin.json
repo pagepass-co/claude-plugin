@@ -1,0 +1,9 @@
+{
+  "name": "pagepass",
+  "version": "0.1.0",
+  "description": "Share files behind passwords, email gates and expiry, make request pages, and download what people send you. Files are encrypted on your computer before upload.",
+  "author": { "name": "PagePass", "url": "https://pagepass.co" },
+  "homepage": "https://pagepass.co",
+  "license": "MIT",
+  "keywords": ["file-sharing", "end-to-end-encryption", "secure-links", "client-portal"]
+}

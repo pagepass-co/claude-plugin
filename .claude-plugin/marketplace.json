@@ -1,0 +1,16 @@
+{
+  "name": "pagepass",
+  "owner": { "name": "PagePass", "url": "https://pagepass.co" },
+  "metadata": {
+    "description": "Official PagePass plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "pagepass",
+      "source": "./plugins/pagepass",
+      "description": "Share files behind passwords, email gates and expiry, make request pages, and download what people send you. Files are encrypted on your computer before upload.",
+      "category": "productivity",
+      "homepage": "https://pagepass.co"
+    }
+  ]
+}
