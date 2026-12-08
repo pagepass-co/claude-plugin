@@ -11,18 +11,18 @@ This plugin installs the [PagePass MCP server](https://www.npmjs.com/package/@_p
 At the Claude Code prompt:
 
 ```
-/plugin marketplace add pagepass/claude-plugin
+/plugin marketplace add pagepass-co/claude-plugin
 /plugin install pagepass@pagepass
 ```
 
 From a shell:
 
 ```sh
-claude plugin marketplace add pagepass/claude-plugin
+claude plugin marketplace add pagepass-co/claude-plugin
 claude plugin install pagepass@pagepass
 ```
 
-In the Claude desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `pagepass/claude-plugin`, then add **pagepass**.
+In the Claude desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `pagepass-co/claude-plugin`, then add **pagepass**.
 
 Then sign in with `/pagepass:login`.
 
